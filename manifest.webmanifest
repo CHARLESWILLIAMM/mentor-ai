@@ -1,0 +1,16 @@
+{
+  "name": "Mentor AI — Calm Dopamine Regulation",
+  "short_name": "Mentor AI",
+  "description": "A calm, real-talk educational AI mentor for sustainable dopamine regulation, deep study focus, and grounded daily habits.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F6F3EC",
+  "theme_color": "#F6F3EC",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
